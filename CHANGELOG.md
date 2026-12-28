@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.8.5] - 2026-12-28
+
+### Changed
+- Words with no vowel are no longer accepted as guesses: CRWTH, PHPHT in
+  English; CRWTH, HTTPS in French.
+
 ## [1.8.4] - 2026-12-16
 
 ### Changed
